@@ -1,0 +1,20 @@
+.box {
+    width: 320px
+}
+
+img {
+    margin: auto;
+    display: block;
+    width: 279px;
+    height: 108px
+}
+
+.box input[type=email] {
+    width: 100%;
+    
+}
+
+.box button {
+    width: 100%;
+    font-size: 18px
+}
